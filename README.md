@@ -46,7 +46,7 @@ The reconstruction deliberately keeps the API call in `lib/api.ts` behind a smal
 
 ## Team
 
-- **Michael Edor**
+- **Michael Edor - Designer**
 
 ## Recovery artifacts
 
