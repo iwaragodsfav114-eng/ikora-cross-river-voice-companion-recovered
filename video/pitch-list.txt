@@ -1,0 +1,13 @@
+file '/home/ubuntu/ikora-repo/video/pitch-frames/01-hook.png'
+duration 10.5
+file '/home/ubuntu/ikora-repo/video/pitch-frames/02-routine-live.png'
+duration 10.5
+file '/home/ubuntu/ikora-repo/video/pitch-frames/03-farmer-live.png'
+duration 10.5
+file '/home/ubuntu/ikora-repo/video/pitch-frames/04-health-live.png'
+duration 10.5
+file '/home/ubuntu/ikora-repo/video/pitch-frames/05-sync.png'
+duration 10.5
+file '/home/ubuntu/ikora-repo/video/pitch-frames/06-close.png'
+duration 10.5
+file '/home/ubuntu/ikora-repo/video/pitch-frames/06-close.png'

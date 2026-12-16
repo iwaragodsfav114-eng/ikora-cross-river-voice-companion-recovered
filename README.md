@@ -54,7 +54,8 @@ The reconstruction deliberately keeps the API call in `lib/api.ts` behind a smal
 - `recovered/app.config.json` — original Expo app configuration extracted from the APK.
 - `recovered/feature-evidence.txt` — readable strings and route/API evidence.
 - `docs/recovery-notes.md` — limits, provenance, and next steps.
-- `video/ikora-demo.mp4` — narrated feature walkthrough.
+- `video/ikora-pitch-live-demo.mp4` — pitch-style live-usage session showing the user flow in action.
+- `video/storyboard.md` — approved pitch and live-usage storyboard.
 
 ## Important provenance and safety note
 
