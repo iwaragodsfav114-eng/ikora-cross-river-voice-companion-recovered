@@ -6,6 +6,10 @@ This repository contains a **clean reconstruction** of the Ikora Android app fro
 
 Ikora is designed as a voice-first companion for Cross River users. The evidence recovered from the bundle points to three connected jobs: a conversational daily check-in, practical questions for farmers and extension agents, and private health-note capture. The app reduces the friction of typing, provides a simple prompt such as “What are you feeling?”, and supports a sync-backed experience when the user chooses to connect.
 
+## What the project does
+
+Ikora gives users a simple voice-first way to ask for help, reflect on how they are feeling, record private notes, and ask practical farming questions. The project combines a mobile Expo/React Native interface with an API boundary for the connected companion experience. It is intended to make useful support more accessible to people who may prefer speaking over typing.
+
 ## Observed feature set
 
 - **Voice-first input:** the APK requests `RECORD_AUDIO` and uses Expo Audio.
@@ -15,6 +19,17 @@ Ikora is designed as a voice-first companion for Cross River users. The evidence
 - **Sync/session infrastructure:** the build contains an Ikora API base URL, authentication/session strings, and `/api/ikora/health-sync`.
 - **Cross-platform Expo foundation:** SDK 58, Expo Router, React Native, Expo Audio, Expo Video, and portrait orientation are present in the build config.
 
+## Features built during the sprint
+
+- Voice-first prompt and microphone-ready interaction
+- Daily routine conversational check-in
+- Farmer and extension-agent question flow for crops and animals
+- Private health-note capture with a clear “not a diagnosis” boundary
+- Local-first privacy messaging and optional synchronization path
+- Typed API adapter for the Ikora health-sync endpoint
+- Reconstructed mobile home screen with feature cards and response state
+- APK recovery evidence, technical notes, and a narrated product demo video
+
 ## Run the reconstruction
 
 ```bash
@@ -23,6 +38,15 @@ npx expo start
 ```
 
 The reconstruction deliberately keeps the API call in `lib/api.ts` behind a small typed boundary. The original request contract was not recoverable as readable source, so adjust that adapter against the deployed backend before using it in production.
+
+## AI tools used
+
+- **Manus AI:** APK inspection and recovery, feature analysis, code reconstruction, repository setup, GitHub publishing, documentation, and demo-video production.
+- **Claude AI:** AI-assisted planning, implementation review, documentation refinement, and product-language support during the sprint.
+
+## Team
+
+- **Michael Edor**
 
 ## Recovery artifacts
 
