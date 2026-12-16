@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Ikora — Cross River Voice Companion",
+    "slug": "ikora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "ikora",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router", ["expo-audio", {"microphonePermission": "Allow Ikora to access your microphone."}]],
+    "android": {"package": "space.manus.ikora.reconstructed", "permissions": ["RECORD_AUDIO", "MODIFY_AUDIO_SETTINGS", "FOREGROUND_SERVICE", "FOREGROUND_SERVICE_MEDIA_PLAYBACK"]}
+  }
+}
